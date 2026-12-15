@@ -6,7 +6,7 @@ A minimal, responsive academic website for GitHub Pages. Plain HTML and CSS, wit
 
 - `index.html`: name, academic background, and portrait.
 - `styles.css`: typography, spacing, and mobile layout.
-- `images/aj-lamotta-retouched.png`: current portrait photo. The original is preserved as `images/aj-lamotta.png`. To change the portrait, update the image path and dimensions in `index.html`.
+- `images/aj-lamotta.png`: original, unmodified portrait photo used by the website. To change the portrait, update the image path and dimensions in `index.html`.
 
 ## Preview
 
