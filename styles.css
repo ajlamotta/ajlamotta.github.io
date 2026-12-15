@@ -34,6 +34,15 @@ h1 {
 p { margin: 0; }
 p + p { margin-top: 18px; }
 
+.contact { margin-top: 24px; }
+.contact a {
+  color: #253e36;
+  text-decoration-color: #748d85;
+  text-underline-offset: 4px;
+}
+.contact a:hover { text-decoration-color: currentColor; }
+.contact a:focus-visible { outline: 2px solid #748d85; outline-offset: 4px; }
+
 .portrait {
   display: block;
   width: 100%;
